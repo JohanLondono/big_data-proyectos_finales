@@ -1,0 +1,5 @@
+pandas>=1.0.0
+bibtexparser>=1.2.0
+matplotlib>=3.2.0
+nltk>=3.5.0
+openpyxl>=3.0.0
